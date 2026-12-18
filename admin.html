@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#123b72"><link rel="stylesheet" href="styles.css"><title>AR Travels Admin</title></head><body class="admin-body">
+<header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">AR</span><span><b>AR TRAVELS</b><small>Private administration · Prototype</small></span></a><a class="back-link" href="index.html">← Customer app</a></header>
+<main class="admin-wrap"><div class="admin-heading"><div><span class="eyebrow">CONTROL PANEL</span><h1>Admin dashboard</h1><p>Manage enquiries and follow up with customers.</p></div><span class="demo-pill">DEMO PREVIEW</span></div>
+<div class="security-note"><b>Security setup required before launch</b><p>This is a visual prototype, not a protected login. Employee accounts, passwords and permissions are not active yet. Before using real customer information, connect secure authentication and database permissions. Only the owner should be able to invite staff and change roles.</p></div>
+<section class="admin-panel staff-panel"><div class="panel-top"><div><h2>Team access</h2><p>Preview of the employee roles planned for AR Travels.</p></div><span class="demo-pill">SAMPLE TEAM</span></div>
+<div class="role-grid">
+ <article><span class="role-icon">👑</span><b>Owner / Admin</b><p>Full access: enquiries, staff accounts, settings and reports.</p><span class="role-tag owner">Owner</span></article>
+ <article><span class="role-icon">🎫</span><b>Booking staff</b><p>View and update booking requests, contact customers and confirm status.</p><span class="role-tag">Bookings</span></article>
+ <article><span class="role-icon">📑</span><b>Document staff</b><p>Handle document-service enquiries assigned to the team.</p><span class="role-tag">Documents</span></article>
+</div>
+<p class="staff-footnote">In the live system, employees will sign in with their own accounts. They will not share the owner's password.</p></section>
+<section class="stats"><article><small>Total enquiries</small><strong id="total">3</strong></article><article><small>Pending</small><strong id="pending">2</strong></article><article><small>Confirmed</small><strong id="confirmed">1</strong></article></section>
+<section class="admin-panel"><div class="panel-top"><div><h2>Booking requests</h2><p>Sample records to preview the workflow.</p></div><select id="filter"><option value="All">All statuses</option><option>Pending</option><option>Confirmed</option><option>Cancelled</option></select></div>
+<div class="table-wrap"><table><thead><tr><th>Customer</th><th>Service</th><th>Travel details</th><th>Date</th><th>Status</th><th>Action</th></tr></thead><tbody id="requests"></tbody></table></div>
+</section>
+<section class="admin-panel workflow"><h2>Suggested enquiry workflow</h2><div class="workflow-grid"><div><b>1. New request</b><p>Customer submits a service request.</p></div><div><b>2. Review</b><p>Check details and confirm availability and price.</p></div><div><b>3. Contact customer</b><p>Send a quote and request approval.</p></div><div><b>4. Confirm</b><p>Update status after customer accepts.</p></div></div></section>
+</main><footer><span>© AR Travels</span><span>Owner access only — secure login not yet connected</span></footer><script src="admin.js"></script></body></html>

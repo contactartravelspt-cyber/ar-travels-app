@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#123b72"><link rel="stylesheet" href="styles.css"><title>AR Travels · Secure Team Portal</title></head>
+<body class="admin-body">
+<header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">AR</span><span><b>AR TRAVELS</b><small>Secure team portal</small></span></a><div class="nav-right"><select id="language" aria-label="Language"><option value="en">English</option><option value="pt">Português</option><option value="bn">বাংলা</option></select><a class="back-link" href="index.html">Customer app</a></div></header>
+<main class="admin-wrap">
+<section id="loginPanel" class="auth-card">
+<span class="eyebrow">PRIVATE STAFF ACCESS</span><h1>Team sign in</h1><p>Sign in using the individual account invited by the AR Travels owner.</p>
+<form id="loginForm"><label>Email address<input name="email" type="email" required autocomplete="username" placeholder="name@example.com"></label><label>Password<input name="password" type="password" required autocomplete="current-password" placeholder="Your password"></label><button class="btn primary submit" type="submit">Sign in</button></form>
+<p class="auth-help">Staff accounts are created by the owner. Public sign-up is disabled.</p><p id="loginMessage" class="status" role="status"></p></section>
+<section id="dashboardPanel" hidden>
+<div class="admin-heading"><div><span class="eyebrow">PRIVATE CONTROL PANEL</span><h1>Team dashboard</h1><p id="signedInAs"></p></div><button id="signOut" class="btn secondary-btn">Sign out</button></div>
+<div class="stats"><article><small>Total enquiries</small><strong id="total">0</strong></article><article><small>Pending</small><strong id="pending">0</strong></article><article><small>Confirmed</small><strong id="confirmed">0</strong></article></div>
+<section class="admin-panel"><div class="panel-top"><div><h2>Booking requests</h2><p>Customer enquiries accessible to the team.</p></div><select id="filter"><option>All</option><option>Pending</option><option>Confirmed</option><option>Cancelled</option></select></div>
+<div class="table-wrap"><table><thead><tr><th>Customer</th><th>Service</th><th>Travel details</th><th>Date</th><th>Status</th><th>Update</th></tr></thead><tbody id="requests"><tr><td colspan="6">Sign in to load requests.</td></tr></tbody></table></div></section>
+<section id="ownerPanel" class="admin-panel staff-panel" hidden><div class="panel-top"><div><h2>Invite employee</h2><p>Owner-only action. Each employee receives their own sign-in invitation.</p></div><span class="demo-pill">OWNER</span></div>
+<form id="inviteForm" class="invite-form"><label>Employee email<input name="email" type="email" required placeholder="employee@example.com"></label><button class="btn primary" type="submit">Send invitation</button></form><p id="inviteMessage" class="status" role="status"></p><p class="auth-help">All employees have the same staff permissions. Only the owner can invite or remove staff and manage access.</p></section>
+</section>
+</main><footer><span>© AR Travels</span><span>Private team portal · Individual accounts</span></footer>
+<script src="supabase-config.js"></script><script type="module" src="secure-admin.js"></script></body></html>
